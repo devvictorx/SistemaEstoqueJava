@@ -1,0 +1,6 @@
+2025-11-23 16:06:45 - [main] Produto Inserido: Livro Java Master (ID: 1)
+2025-11-23 16:06:45 - [main] Produto Inserido: Curso POO Completo (ID: 2)
+2025-11-23 16:06:45 - [main] Listagem de produtos executada.
+2025-11-23 16:06:45 - [main] Saída de Estoque do ID 1: 5 unidades. Novo estoque: 5
+2025-11-23 16:06:45 - [main] Produto Deletado: ID 2
+2025-11-23 16:06:45 - [main] Listagem de produtos executada.
